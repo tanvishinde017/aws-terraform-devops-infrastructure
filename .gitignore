@@ -1,0 +1,11 @@
+# Terraform files to ignore
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# OS files
+.DS_Store
+Thumbs.db
